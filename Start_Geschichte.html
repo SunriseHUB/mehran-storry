@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Ein Tag im Hamburg</title>
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    color:#003300;
+    text-align:center;
+    background: linear-gradient(to top, #87CEEB 0%, #c0f0ff 100%);
+    overflow-x:hidden;
+}
+
+/* Солнце */
+.sun {
+    position: fixed;
+    top: 50px;
+    left: 50px;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, #fff700 0%, #ffcc00 70%);
+    border-radius: 50%;
+    box-shadow: 0 0 50px #fff700;
+    z-index: -1;
+}
+
+/* Облака */
+.cloud {
+    position: absolute;
+    background: #fff;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: moveClouds linear infinite;
+}
+@keyframes moveClouds {
+    0% { transform: translateX(-200px); }
+    100% { transform: translateX(100vw); }
+}
+
+/* Птицы */
+.bird {
+    position: absolute;
+    width: 40px;
+    height: 20px;
+    background: url('https://i.ibb.co/0QKxZVY/bird.png') no-repeat center/contain;
+    animation: flyBirds linear infinite;
+}
+@keyframes flyBirds {
+    0% { transform: translateX(-50px) translateY(0); }
+    50% { transform: translateX(50vw) translateY(-20px); }
+    100% { transform: translateX(100vw) translateY(0); }
+}
+
+/* Заголовки */
+h1 { margin-top: 40px; font-size: 50px; color:#004400; text-shadow:1px 1px 2px #ffffff; }
+p { width:70%; margin: 20px auto; font-size:18px; line-height:1.6; }
+
+/* Изображения */
+.story-image {
+    width:200px;
+    margin:10px;
+    border-radius:10px;
+}
+
+/* Кнопки персонажей */
+.button-link {
+    display:inline-block;
+    text-decoration:none;
+    background: #28a745;
+    color:white;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-size:16px;
+    margin:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.button-link:hover {
+    background:#1e7e34;
+    transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<div class="sun"></div>
+
+<!-- Облака -->
+<div class="cloud" style="width:120px;height:60px; top:80px; animation-duration:60s;"></div>
+<div class="cloud" style="width:180px;height:80px; top:150px; animation-duration:80s;"></div>
+<div class="cloud" style="width:100px;height:50px; top:50px; animation-duration:50s;"></div>
+
+<!-- Птицы -->
+<div class="bird" style="top:120px; animation-duration:15s;"></div>
+<div class="bird" style="top:200px; animation-duration:20s;"></div>
+
+<h1>Ein Tag im Hamburg</h1>
+
+<!-- Фото -->
+<img class="story-image" src="https://i.etsystatic.com/23018787/r/il/4a6d99/4746213932/il_1080xN.4746213932_ok39.jpg" alt="Hafen in Hamburg">
+<img class="story-image" src="c:/Users/User/Pictures/20251222_003453.jpg" alt="Lokales Foto Hamburg">
+
+<p>
+Meha war vierzehn und lebte erst seit einem Jahr in Hamburg. Die Stadt war für ihn riesig, laut und manchmal ein bisschen überwältigend. Said, fünfzehn, war schon länger hier und kannte fast jede Ecke von Wilhelmsburg. Naweed war ebenfalls fünfzehn und erst vor kurzem nach Hamburg gekommen. Die drei hatten sich in der Schule kennengelernt, zuerst zufällig, später wurden sie unzertrennlich.
+
+An einem kühlen Herbstnachmittag beschlossen sie, nach der Schule an die Elbe zu gehen. Der Himmel war grau, aber die Luft roch frisch, und die Möwen kreisten laut über den Docks. Said hatte seine Kamera dabei, weil er unbedingt Fotos vom Hafen machen wollte. „Komm, wir gehen bis zur Elbphilharmonie“, schlug Said vor. Meha zuckte mit den Schultern, grinste aber. „Warum nicht. Vielleicht sieht’s in echt besser aus als auf Bildern.“
+
+Sie liefen am Wasser entlang, vorbei an Containerschiffen, Touristen und Straßenmusikern. Meha blieb immer wieder stehen, um die riesigen Kräne zu bestaunen. Für ihn sahen sie aus wie Metallriesen, die über die Stadt wachten. Naweed hingegen beobachtete die Boote, die auf der Elbe hin- und herfuhren. „Stellt euch vor, wir könnten auf eines klettern und einfach losfahren“, sagte er mit einem schelmischen Grinsen.
+
+Als sie die Elbphilharmonie erreichten, setzte sich Said auf eine Bank und begann zu fotografieren. Meha stellte sich daneben und beobachtete die Menschen, die hinein- und hinausgingen. Naweed setzte sich auf das Geländer und ließ die Beine baumeln, den Blick aufs Wasser gerichtet. „Ich glaube, Hamburg ist größer, als ich gedacht habe“, murmelte er leise, aber glücklich.
+
+„Weißt du“, sagte Said plötzlich, „manchmal denke ich, dass Hamburg uns eine Chance gibt. Auch wenn es schwer ist.“ Meha nickte langsam. „Ja… aber wir müssen sie auch nutzen.“ Naweed lächelte und fügte hinzu: „Und wir haben uns gegenseitig – das hilft mehr, als man denkt.“
+
+In diesem Moment kam ein starker Windstoß vom Wasser, und Saids Mütze flog davon. Alle rannten lachend hinterher, stolperten fast über ihre eigenen Füße und prallten schließlich gegen einen Laternenpfahl. Naweed fing die Mütze im letzten Moment auf, während Said erstaunt lachte. „Danke, Naweed! Du bist mein Held heute!“ sagte er, und die drei lachten noch lauter.
+
+Als die Sonne langsam unterging, machten sie sich auf den Rückweg. Die Lichter des Hafens spiegelten sich im Wasser, und die Stadt wirkte plötzlich warm und vertraut. „Egal, was kommt“, sagte Meha leise, „wir schaffen das.“ Said klopfte ihm auf die Schulter. Naweed grinste und sagte: „Zusammen schaffen wir alles.“
+
+Und so gingen sie weiter, drei Freunde, die in einer neuen Stadt ihren eigenen Weg fanden – jeder mit seinen Träumen, aber gemeinsam stark.
+</p>
+
+<h2>Story Personen</h2>
+<div>
+    <a class="button-link" href="Said.html">Said</a>
+    <a class="button-link" href="Meha.html">Meha</a>
+    <a class="button-link" href="Naweed.html">Naweed</a>
+</div>
+
+<!-- Аудио -->
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  Dein Browser unterstützt kein Audio.
+</audio>
+
+</body>
+</html>
